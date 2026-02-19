@@ -1,0 +1,274 @@
+E:\New folder (2)\Login\Login\bin\Debug\Login.exe.config
+E:\New folder (2)\Login\Login\bin\Debug\Login.exe
+E:\New folder (2)\Login\Login\bin\Debug\Login.pdb
+E:\New folder (2)\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+E:\New folder (2)\Login\Login\obj\Debug\Login.Properties.Resources.resources
+E:\New folder (2)\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+E:\New folder (2)\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+E:\New folder (2)\Login\Login\obj\Debug\Login.exe
+E:\New folder (2)\Login\Login\obj\Debug\Login.pdb
+E:\New folder (2)\Login\Login\obj\Debug\Login.FormLogin.resources
+E:\New folder (2)\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+E:\New folder (2)\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+C:\Users\mirza\Desktop\ezyzip\Login\Login\bin\Debug\Login.exe.config
+C:\Users\mirza\Desktop\ezyzip\Login\Login\bin\Debug\Login.exe
+C:\Users\mirza\Desktop\ezyzip\Login\Login\bin\Debug\Login.pdb
+C:\Users\mirza\Desktop\ezyzip\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+C:\Users\mirza\Desktop\ezyzip\Login\Login\obj\Debug\Login.FormLogin.resources
+C:\Users\mirza\Desktop\ezyzip\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+C:\Users\mirza\Desktop\ezyzip\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+C:\Users\mirza\Desktop\ezyzip\Login\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\mirza\Desktop\ezyzip\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+C:\Users\mirza\Desktop\ezyzip\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+C:\Users\mirza\Desktop\ezyzip\Login\Login\obj\Debug\Login.exe
+C:\Users\mirza\Desktop\ezyzip\Login\Login\obj\Debug\Login.pdb
+E:\Project\Project\Login\Login\bin\Debug\Login.exe.config
+E:\Project\Project\Login\Login\bin\Debug\Login.exe
+E:\Project\Project\Login\Login\bin\Debug\Login.pdb
+E:\Project\Project\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+E:\Project\Project\Login\Login\obj\Debug\Login.FormLogin.resources
+E:\Project\Project\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+E:\Project\Project\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+E:\Project\Project\Login\Login\obj\Debug\Login.Properties.Resources.resources
+E:\Project\Project\Login\Login\obj\Debug\Login.UserControlManageMovieTicket.resources
+E:\Project\Project\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+E:\Project\Project\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+E:\Project\Project\Login\Login\obj\Debug\Login.exe
+E:\Project\Project\Login\Login\obj\Debug\Login.pdb
+E:\Project\Project\Login\Login\obj\Debug\Login.FormMovieTicket.resources
+C:\Users\mirza\Desktop\ezyzip 1\Project\Login\Login\bin\Debug\Login.exe.config
+C:\Users\mirza\Desktop\ezyzip 1\Project\Login\Login\bin\Debug\Login.exe
+C:\Users\mirza\Desktop\ezyzip 1\Project\Login\Login\bin\Debug\Login.pdb
+C:\Users\mirza\Desktop\ezyzip 1\Project\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+C:\Users\mirza\Desktop\ezyzip 1\Project\Login\Login\obj\Debug\Login.FormMovieTicket.resources
+C:\Users\mirza\Desktop\ezyzip 1\Project\Login\Login\obj\Debug\Login.FormLogin.resources
+C:\Users\mirza\Desktop\ezyzip 1\Project\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+C:\Users\mirza\Desktop\ezyzip 1\Project\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+C:\Users\mirza\Desktop\ezyzip 1\Project\Login\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\mirza\Desktop\ezyzip 1\Project\Login\Login\obj\Debug\Login.UserControlManageMovieTicket.resources
+C:\Users\mirza\Desktop\ezyzip 1\Project\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+C:\Users\mirza\Desktop\ezyzip 1\Project\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+C:\Users\mirza\Desktop\ezyzip 1\Project\Login\Login\obj\Debug\Login.exe
+C:\Users\mirza\Desktop\ezyzip 1\Project\Login\Login\obj\Debug\Login.pdb
+E:\New folder (3)\Login\Login\bin\Debug\Login.exe.config
+E:\New folder (3)\Login\Login\bin\Debug\Login.exe
+E:\New folder (3)\Login\Login\bin\Debug\Login.pdb
+E:\New folder (3)\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+E:\New folder (3)\Login\Login\obj\Debug\Login.FormMovieTicket.resources
+E:\New folder (3)\Login\Login\obj\Debug\Login.FormLogin.resources
+E:\New folder (3)\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+E:\New folder (3)\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+E:\New folder (3)\Login\Login\obj\Debug\Login.Properties.Resources.resources
+E:\New folder (3)\Login\Login\obj\Debug\Login.UserControlManageMovieTicket.resources
+E:\New folder (3)\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+E:\New folder (3)\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+E:\New folder (3)\Login\Login\obj\Debug\Login.exe
+E:\New folder (3)\Login\Login\obj\Debug\Login.pdb
+E:\New folder (3)\Login\Login\obj\Debug\Login.FormManageEmployee.resources
+D:\project\Login\Login\bin\Debug\Login.exe.config
+D:\project\Login\Login\bin\Debug\Login.exe
+D:\project\Login\Login\bin\Debug\Login.pdb
+D:\project\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+D:\project\Login\Login\obj\Debug\Login.FormManageEmployee.resources
+D:\project\Login\Login\obj\Debug\Login.FormMovieTicket.resources
+D:\project\Login\Login\obj\Debug\Login.FormLogin.resources
+D:\project\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+D:\project\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+D:\project\Login\Login\obj\Debug\Login.Properties.Resources.resources
+D:\project\Login\Login\obj\Debug\Login.UserControlManageMovieTicket.resources
+D:\project\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+D:\project\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+D:\project\Login\Login\obj\Debug\Login.exe
+D:\project\Login\Login\obj\Debug\Login.pdb
+E:\MT Project\project\Login\Login\bin\Debug\Login.exe.config
+E:\MT Project\project\Login\Login\bin\Debug\Login.exe
+E:\MT Project\project\Login\Login\bin\Debug\Login.pdb
+E:\MT Project\project\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+E:\MT Project\project\Login\Login\obj\Debug\Login.FormManageEmployee.resources
+E:\MT Project\project\Login\Login\obj\Debug\Login.FormMovieTicket.resources
+E:\MT Project\project\Login\Login\obj\Debug\Login.FormLogin.resources
+E:\MT Project\project\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+E:\MT Project\project\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+E:\MT Project\project\Login\Login\obj\Debug\Login.Properties.Resources.resources
+E:\MT Project\project\Login\Login\obj\Debug\Login.UserControlManageMovieTicket.resources
+E:\MT Project\project\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+E:\MT Project\project\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+E:\MT Project\project\Login\Login\obj\Debug\Login.exe
+E:\MT Project\project\Login\Login\obj\Debug\Login.pdb
+C:\Users\HP\Downloads\Movie\MT Project\project\Login\Login\bin\Debug\Login.exe.config
+C:\Users\HP\Downloads\Movie\MT Project\project\Login\Login\bin\Debug\Login.exe
+C:\Users\HP\Downloads\Movie\MT Project\project\Login\Login\bin\Debug\Login.pdb
+C:\Users\HP\Downloads\Movie\MT Project\project\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+C:\Users\HP\Downloads\Movie\MT Project\project\Login\Login\obj\Debug\Login.FormManageEmployee.resources
+C:\Users\HP\Downloads\Movie\MT Project\project\Login\Login\obj\Debug\Login.FormMovieTicket.resources
+C:\Users\HP\Downloads\Movie\MT Project\project\Login\Login\obj\Debug\Login.FormLogin.resources
+C:\Users\HP\Downloads\Movie\MT Project\project\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+C:\Users\HP\Downloads\Movie\MT Project\project\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+C:\Users\HP\Downloads\Movie\MT Project\project\Login\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\HP\Downloads\Movie\MT Project\project\Login\Login\obj\Debug\Login.UserControlManageMovieTicket.resources
+C:\Users\HP\Downloads\Movie\MT Project\project\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+C:\Users\HP\Downloads\Movie\MT Project\project\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\Movie\MT Project\project\Login\Login\obj\Debug\Login.exe
+C:\Users\HP\Downloads\Movie\MT Project\project\Login\Login\obj\Debug\Login.pdb
+C:\Users\hasan\Downloads\Movie (2)\Movie\MT Project\project\Login\Login\bin\Debug\Login.exe.config
+C:\Users\hasan\Downloads\Movie (2)\Movie\MT Project\project\Login\Login\bin\Debug\Login.exe
+C:\Users\hasan\Downloads\Movie (2)\Movie\MT Project\project\Login\Login\bin\Debug\Login.pdb
+C:\Users\hasan\Downloads\Movie (2)\Movie\MT Project\project\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+C:\Users\hasan\Downloads\Movie (2)\Movie\MT Project\project\Login\Login\obj\Debug\Login.FormManageEmployee.resources
+C:\Users\hasan\Downloads\Movie (2)\Movie\MT Project\project\Login\Login\obj\Debug\Login.FormMovieTicket.resources
+C:\Users\hasan\Downloads\Movie (2)\Movie\MT Project\project\Login\Login\obj\Debug\Login.FormLogin.resources
+C:\Users\hasan\Downloads\Movie (2)\Movie\MT Project\project\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+C:\Users\hasan\Downloads\Movie (2)\Movie\MT Project\project\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+C:\Users\hasan\Downloads\Movie (2)\Movie\MT Project\project\Login\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\hasan\Downloads\Movie (2)\Movie\MT Project\project\Login\Login\obj\Debug\Login.UserControlManageMovieTicket.resources
+C:\Users\hasan\Downloads\Movie (2)\Movie\MT Project\project\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+C:\Users\hasan\Downloads\Movie (2)\Movie\MT Project\project\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+C:\Users\hasan\Downloads\Movie (2)\Movie\MT Project\project\Login\Login\obj\Debug\Login.exe
+C:\Users\hasan\Downloads\Movie (2)\Movie\MT Project\project\Login\Login\obj\Debug\Login.pdb
+C:\Users\HP\Downloads\Final\Login\Login\bin\Debug\Login.exe.config
+C:\Users\HP\Downloads\Final\Login\Login\bin\Debug\Login.exe
+C:\Users\HP\Downloads\Final\Login\Login\bin\Debug\Login.pdb
+C:\Users\HP\Downloads\Final\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+C:\Users\HP\Downloads\Final\Login\Login\obj\Debug\Login.FormManageEmployee.resources
+C:\Users\HP\Downloads\Final\Login\Login\obj\Debug\Login.FormMovieTicket.resources
+C:\Users\HP\Downloads\Final\Login\Login\obj\Debug\Login.FormLogin.resources
+C:\Users\HP\Downloads\Final\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+C:\Users\HP\Downloads\Final\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+C:\Users\HP\Downloads\Final\Login\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\HP\Downloads\Final\Login\Login\obj\Debug\Login.UserControlManageMovieTicket.resources
+C:\Users\HP\Downloads\Final\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+C:\Users\HP\Downloads\Final\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\Final\Login\Login\obj\Debug\Login.exe
+C:\Users\HP\Downloads\Final\Login\Login\obj\Debug\Login.pdb
+C:\Users\hasan\Downloads\Final (2)\Final\Login\Login\bin\Debug\Login.exe.config
+C:\Users\hasan\Downloads\Final (2)\Final\Login\Login\bin\Debug\Login.exe
+C:\Users\hasan\Downloads\Final (2)\Final\Login\Login\bin\Debug\Login.pdb
+C:\Users\hasan\Downloads\Final (2)\Final\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+C:\Users\hasan\Downloads\Final (2)\Final\Login\Login\obj\Debug\Login.FormManageEmployee.resources
+C:\Users\hasan\Downloads\Final (2)\Final\Login\Login\obj\Debug\Login.FormMovieTicket.resources
+C:\Users\hasan\Downloads\Final (2)\Final\Login\Login\obj\Debug\Login.FormLogin.resources
+C:\Users\hasan\Downloads\Final (2)\Final\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+C:\Users\hasan\Downloads\Final (2)\Final\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+C:\Users\hasan\Downloads\Final (2)\Final\Login\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\hasan\Downloads\Final (2)\Final\Login\Login\obj\Debug\Login.UserControlManageMovieTicket.resources
+C:\Users\hasan\Downloads\Final (2)\Final\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+C:\Users\hasan\Downloads\Final (2)\Final\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+C:\Users\hasan\Downloads\Final (2)\Final\Login\Login\obj\Debug\Login.exe
+C:\Users\hasan\Downloads\Final (2)\Final\Login\Login\obj\Debug\Login.pdb
+C:\Users\nick\Downloads\MT\Login\Login\bin\Debug\Login.exe.config
+C:\Users\nick\Downloads\MT\Login\Login\bin\Debug\Login.exe
+C:\Users\nick\Downloads\MT\Login\Login\bin\Debug\Login.pdb
+C:\Users\nick\Downloads\MT\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+C:\Users\nick\Downloads\MT\Login\Login\obj\Debug\Login.FormManageEmployee.resources
+C:\Users\nick\Downloads\MT\Login\Login\obj\Debug\Login.FormMovieTicket.resources
+C:\Users\nick\Downloads\MT\Login\Login\obj\Debug\Login.FormLogin.resources
+C:\Users\nick\Downloads\MT\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+C:\Users\nick\Downloads\MT\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+C:\Users\nick\Downloads\MT\Login\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\nick\Downloads\MT\Login\Login\obj\Debug\Login.UserControlManageMovieTicket.resources
+C:\Users\nick\Downloads\MT\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+C:\Users\nick\Downloads\MT\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+C:\Users\nick\Downloads\MT\Login\Login\obj\Debug\Login.exe
+C:\Users\nick\Downloads\MT\Login\Login\obj\Debug\Login.pdb
+C:\Users\nick\Downloads\MT\Login\Login\obj\Debug\Login.EmployeeDashBoard.resources
+C:\Users\nick\Downloads\MT\Login\Login\obj\Debug\Login.EmployeeProfile.resources
+C:\Users\hasan\Downloads\MT\MT\Login\Login\bin\Debug\Login.exe.config
+C:\Users\hasan\Downloads\MT\MT\Login\Login\bin\Debug\Login.exe
+C:\Users\hasan\Downloads\MT\MT\Login\Login\bin\Debug\Login.pdb
+C:\Users\hasan\Downloads\MT\MT\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+C:\Users\hasan\Downloads\MT\MT\Login\Login\obj\Debug\Login.EmployeeDashBoard.resources
+C:\Users\hasan\Downloads\MT\MT\Login\Login\obj\Debug\Login.EmployeeProfile.resources
+C:\Users\hasan\Downloads\MT\MT\Login\Login\obj\Debug\Login.FormManageEmployee.resources
+C:\Users\hasan\Downloads\MT\MT\Login\Login\obj\Debug\Login.FormMovieTicket.resources
+C:\Users\hasan\Downloads\MT\MT\Login\Login\obj\Debug\Login.FormLogin.resources
+C:\Users\hasan\Downloads\MT\MT\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+C:\Users\hasan\Downloads\MT\MT\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+C:\Users\hasan\Downloads\MT\MT\Login\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\hasan\Downloads\MT\MT\Login\Login\obj\Debug\Login.UserControlManageMovieTicket.resources
+C:\Users\hasan\Downloads\MT\MT\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+C:\Users\hasan\Downloads\MT\MT\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+C:\Users\hasan\Downloads\MT\MT\Login\Login\obj\Debug\Login.exe
+C:\Users\hasan\Downloads\MT\MT\Login\Login\obj\Debug\Login.pdb
+C:\Users\hasan\Downloads\MT\MT\Login\Login\obj\Debug\Login.FormEmployeeMovieTicket.resources
+C:\Users\hasan\Downloads\MT\MT\Login\Login\obj\Debug\Login.FormManagerSellRecord.resources
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.EmployeeDashBoard.resources
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.EmployeeProfile.resources
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.FormEmployeeMovieTicket.resources
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.FormManageEmployee.resources
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.FormManagerSellRecord.resources
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.FormMovieTicket.resources
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.FormLogin.resources
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.FormSell.resources
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.FormSellsRecord.resources
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.UserControlManageMovieTicket.resources
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.exe
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\obj\Debug\Login.pdb
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\bin\Debug\Login.exe.config
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\bin\Debug\Login.exe
+C:\Users\ASHIK\Downloads\Login 1\Login\Login\bin\Debug\Login.pdb
+F:\c#\Login 1\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+F:\c#\Login 1\Login\Login\obj\Debug\Login.EmployeeDashBoard.resources
+F:\c#\Login 1\Login\Login\obj\Debug\Login.EmployeeProfile.resources
+F:\c#\Login 1\Login\Login\obj\Debug\Login.FormEmployeeMovieTicket.resources
+F:\c#\Login 1\Login\Login\obj\Debug\Login.FormManageEmployee.resources
+F:\c#\Login 1\Login\Login\obj\Debug\Login.FormMovieTicket.resources
+F:\c#\Login 1\Login\Login\obj\Debug\Login.FormLogin.resources
+F:\c#\Login 1\Login\Login\obj\Debug\Login.FormSell.resources
+F:\c#\Login 1\Login\Login\obj\Debug\Login.FormSellsRecord.resources
+F:\c#\Login 1\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+F:\c#\Login 1\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+F:\c#\Login 1\Login\Login\obj\Debug\Login.Properties.Resources.resources
+F:\c#\Login 1\Login\Login\obj\Debug\Login.UserControlManageMovieTicket.resources
+F:\c#\Login 1\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+F:\c#\Login 1\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+F:\c#\Login 1\Login\Login\obj\Debug\Login.exe
+F:\c#\Login 1\Login\Login\obj\Debug\Login.pdb
+F:\c#\Login 1\Login\Login\bin\Debug\Login.exe.config
+F:\c#\Login 1\Login\Login\bin\Debug\Login.exe
+F:\c#\Login 1\Login\Login\bin\Debug\Login.pdb
+F:\Final\Login 1\Login\Login\bin\Debug\Login.exe.config
+F:\Final\Login 1\Login\Login\bin\Debug\Login.exe
+F:\Final\Login 1\Login\Login\bin\Debug\Login.pdb
+F:\Final\Login 1\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+F:\Final\Login 1\Login\Login\obj\Debug\Login.EmployeeDashBoard.resources
+F:\Final\Login 1\Login\Login\obj\Debug\Login.EmployeeProfile.resources
+F:\Final\Login 1\Login\Login\obj\Debug\Login.FormEmployeeMovieTicket.resources
+F:\Final\Login 1\Login\Login\obj\Debug\Login.FormManageEmployee.resources
+F:\Final\Login 1\Login\Login\obj\Debug\Login.FormMovieTicket.resources
+F:\Final\Login 1\Login\Login\obj\Debug\Login.FormLogin.resources
+F:\Final\Login 1\Login\Login\obj\Debug\Login.FormSell.resources
+F:\Final\Login 1\Login\Login\obj\Debug\Login.FormSellsRecord.resources
+F:\Final\Login 1\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+F:\Final\Login 1\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+F:\Final\Login 1\Login\Login\obj\Debug\Login.Properties.Resources.resources
+F:\Final\Login 1\Login\Login\obj\Debug\Login.UserControlManageMovieTicket.resources
+F:\Final\Login 1\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+F:\Final\Login 1\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+F:\Final\Login 1\Login\Login\obj\Debug\Login.exe
+F:\Final\Login 1\Login\Login\obj\Debug\Login.pdb
+F:\Final\Login 1\CProject\Login\Login\bin\Debug\Login.exe.config
+F:\Final\Login 1\CProject\Login\Login\bin\Debug\Login.exe
+F:\Final\Login 1\CProject\Login\Login\bin\Debug\Login.pdb
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.EmployeeDashBoard.resources
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.EmployeeProfile.resources
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.FormEmployeeMovieTicket.resources
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.FormManageEmployee.resources
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.FormMovieTicket.resources
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.FormLogin.resources
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.FormSell.resources
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.FormSellsRecord.resources
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.FormManagerDashBoard.resources
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.FormManagerProfile.resources
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.Properties.Resources.resources
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.UserControlManageMovieTicket.resources
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.csproj.GenerateResource.cache
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.exe
+F:\Final\Login 1\CProject\Login\Login\obj\Debug\Login.pdb

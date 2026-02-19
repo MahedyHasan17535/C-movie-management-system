@@ -1,0 +1,422 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Final\\Login 1\\CProject\\Login\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|f:\\final\\login 1\\cproject\\login\\login\\formsell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\formsell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\formsell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\formsell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\formsell.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\formsell.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\managerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\managerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\managerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\managerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\employeeprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\employeeprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\employeeprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\employeeprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\managerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\managerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\managerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\managerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\Login\\FormLogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:Login\\FormLogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\formsellsrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\formsellsrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\formmovieticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\formmovieticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\formmovieticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\formmovieticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\formemployeemovieticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\formemployeemovieticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\formsellsrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\formsellsrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\formmanageemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\formmanageemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\formmanageemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\formmanageemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\formemployeemovieticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\formemployeemovieticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\employeedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\employeedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\employeedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\employeedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mirza\\Desktop\\ezyzip\\Login\\Login\\DataAccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C# Project\\SupershopManagement\\SupershopManagement\\FormLogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\Login\\FormLogin.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:Login\\FormLogin.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|F:\\Final\\Login 1\\CProject\\Login\\login\\usercontrolmanagemovieticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A474CF8-55DF-4360-AC9B-6A26962D8D09}|Login\\Login.csproj|solutionrelative:login\\usercontrolmanagemovieticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormSell.Designer.cs",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormSell.Designer.cs",
+              "RelativeDocumentMoniker": "Login\\FormSell.Designer.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormSell.Designer.cs",
+              "RelativeToolTip": "Login\\FormSell.Designer.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAMwNgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:07:53.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeProfile.cs",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\EmployeeProfile.cs",
+              "RelativeDocumentMoniker": "Login\\EmployeeProfile.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\EmployeeProfile.cs",
+              "RelativeToolTip": "Login\\EmployeeProfile.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAQwHUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T03:13:37.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ManagerDashBoard.cs [Design]",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\ManagerDashBoard.cs",
+              "RelativeDocumentMoniker": "Login\\ManagerDashBoard.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\ManagerDashBoard.cs [Design]",
+              "RelativeToolTip": "Login\\ManagerDashBoard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T08:54:33.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ManagerDashBoard.cs",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\ManagerDashBoard.cs",
+              "RelativeDocumentMoniker": "Login\\ManagerDashBoard.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\ManagerDashBoard.cs",
+              "RelativeToolTip": "Login\\ManagerDashBoard.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T07:08:38.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormSell.cs [Design]",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormSell.cs",
+              "RelativeDocumentMoniker": "Login\\FormSell.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormSell.cs [Design]",
+              "RelativeToolTip": "Login\\FormSell.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T20:47:54.894Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormSell.cs",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormSell.cs",
+              "RelativeDocumentMoniker": "Login\\FormSell.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormSell.cs",
+              "RelativeToolTip": "Login\\FormSell.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwDgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T07:50:17.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeProfile.cs [Design]",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\EmployeeProfile.cs",
+              "RelativeDocumentMoniker": "Login\\EmployeeProfile.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\EmployeeProfile.cs [Design]",
+              "RelativeToolTip": "Login\\EmployeeProfile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T20:25:27.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ManagerProfile.cs",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\ManagerProfile.cs",
+              "RelativeDocumentMoniker": "Login\\ManagerProfile.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\ManagerProfile.cs",
+              "RelativeToolTip": "Login\\ManagerProfile.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAqwKYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T07:23:01.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManagerProfile.cs [Design]",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\ManagerProfile.cs",
+              "RelativeDocumentMoniker": "Login\\ManagerProfile.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\ManagerProfile.cs [Design]",
+              "RelativeToolTip": "Login\\ManagerProfile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T07:58:44.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormLogin.cs",
+              "RelativeDocumentMoniker": "Login\\FormLogin.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormLogin.cs",
+              "RelativeToolTip": "Login\\FormLogin.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAiwEAAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T07:18:20.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormLogin.cs [Design]",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormLogin.cs",
+              "RelativeDocumentMoniker": "Login\\FormLogin.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormLogin.cs [Design]",
+              "RelativeToolTip": "Login\\FormLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T18:12:34.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormSellsRecord.cs [Design]",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormSellsRecord.cs",
+              "RelativeDocumentMoniker": "Login\\FormSellsRecord.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormSellsRecord.cs [Design]",
+              "RelativeToolTip": "Login\\FormSellsRecord.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T08:57:25.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormMovieTicket.cs",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormMovieTicket.cs",
+              "RelativeDocumentMoniker": "Login\\FormMovieTicket.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormMovieTicket.cs",
+              "RelativeToolTip": "Login\\FormMovieTicket.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAAAAABAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T08:57:38.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormMovieTicket.cs [Design]",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormMovieTicket.cs",
+              "RelativeDocumentMoniker": "Login\\FormMovieTicket.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormMovieTicket.cs [Design]",
+              "RelativeToolTip": "Login\\FormMovieTicket.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T08:57:36.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormManageEmployee.cs",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormManageEmployee.cs",
+              "RelativeDocumentMoniker": "Login\\FormManageEmployee.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormManageEmployee.cs",
+              "RelativeToolTip": "Login\\FormManageEmployee.cs",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAowAkBAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T03:55:52.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormEmployeeMovieTicket.cs [Design]",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormEmployeeMovieTicket.cs",
+              "RelativeDocumentMoniker": "Login\\FormEmployeeMovieTicket.cs",
+              "ToolTip": "F:\\Final\\Login 1\\Login\\Login\\FormEmployeeMovieTicket.cs [Design]",
+              "RelativeToolTip": "..\\..\\Login\\Login\\FormEmployeeMovieTicket.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T20:30:29.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FormSellsRecord.cs",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormSellsRecord.cs",
+              "RelativeDocumentMoniker": "Login\\FormSellsRecord.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormSellsRecord.cs",
+              "RelativeToolTip": "Login\\FormSellsRecord.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAAEkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T08:57:31.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormManageEmployee.cs [Design]",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormManageEmployee.cs",
+              "RelativeDocumentMoniker": "Login\\FormManageEmployee.cs",
+              "ToolTip": "F:\\Final\\Login 1\\Login\\Login\\FormManageEmployee.cs [Design]",
+              "RelativeToolTip": "..\\..\\Login\\Login\\FormManageEmployee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T08:54:30.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormEmployeeMovieTicket.cs",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormEmployeeMovieTicket.cs",
+              "RelativeDocumentMoniker": "Login\\FormEmployeeMovieTicket.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormEmployeeMovieTicket.cs",
+              "RelativeToolTip": "Login\\FormEmployeeMovieTicket.cs",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAUwMwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T20:30:33.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EmployeeDashBoard.cs",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\EmployeeDashBoard.cs",
+              "RelativeDocumentMoniker": "Login\\EmployeeDashBoard.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\EmployeeDashBoard.cs",
+              "RelativeToolTip": "Login\\EmployeeDashBoard.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwBgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-28T23:35:09.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EmployeeDashBoard.cs [Design]",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\EmployeeDashBoard.cs",
+              "RelativeDocumentMoniker": "Login\\EmployeeDashBoard.cs",
+              "ToolTip": "F:\\Final\\Login 1\\Login\\Login\\EmployeeDashBoard.cs [Design]",
+              "RelativeToolTip": "..\\..\\Login\\Login\\EmployeeDashBoard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T20:33:11.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DataAccess.cs",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\DataAccess.cs",
+              "RelativeDocumentMoniker": "Login\\DataAccess.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\DataAccess.cs",
+              "RelativeToolTip": "Login\\DataAccess.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T08:25:42.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "E:\\C# Project\\SupershopManagement\\SupershopManagement\\FormLogin.cs",
+              "ToolTip": "E:\\C# Project\\SupershopManagement\\SupershopManagement\\FormLogin.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T18:05:07.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\mirza\\Desktop\\ezyzip\\Login\\Login\\DataAccess.cs",
+              "ToolTip": "C:\\Users\\mirza\\Desktop\\ezyzip\\Login\\Login\\DataAccess.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T16:24:35.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FormLogin.Designer.cs",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormLogin.Designer.cs",
+              "RelativeDocumentMoniker": "Login\\FormLogin.Designer.cs",
+              "ToolTip": "F:\\Final\\Login 1\\CProject\\Login\\Login\\FormLogin.Designer.cs",
+              "RelativeToolTip": "Login\\FormLogin.Designer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-19T11:49:22.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UserControlManageMovieTicket.cs [Design]",
+              "DocumentMoniker": "F:\\Final\\Login 1\\CProject\\Login\\Login\\UserControlManageMovieTicket.cs",
+              "RelativeDocumentMoniker": "Login\\UserControlManageMovieTicket.cs",
+              "ToolTip": "C:\\Users\\ASHIK\\Downloads\\Login 1\\Login\\Login\\UserControlManageMovieTicket.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T12:21:25.749Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
